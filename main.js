@@ -1,4 +1,6 @@
-const apiKey = "258c98ac";
+const apiKey = import.meta.env.VITE_OMDB_KEY;
+console.log("API KEY:", apiKey);
+
 const movieInput = document.getElementById("movieInput");
 const searchBtn = document.querySelector("button");
 const movieResults = document.getElementById("movieResults");
