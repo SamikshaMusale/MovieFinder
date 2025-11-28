@@ -56,4 +56,4 @@ This movie finder is ideal for:
 Start searching instantly — no sign-up needed!  
 Just open the link and begin exploring movies.
 
-🌐 **Live Demo:** *(Add link here)* 
+🌐 **Live Demo:** https://moviefinder-beta.vercel.app/
